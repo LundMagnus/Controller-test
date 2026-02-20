@@ -35,11 +35,6 @@ int main() {
     SDL_Event e;
     bool quit = false;
 
-    while (!quit) {
-        while (SDL_PollEvent(&e) != 0) {
-
-        }
-    }
 
     while (!quit) {
         while (SDL_PollEvent(&e) != 0) {
